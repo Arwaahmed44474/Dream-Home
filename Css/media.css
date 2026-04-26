@@ -1,0 +1,60 @@
+@media screen and (min-width:576px){
+    h1{
+        font-size: clamp(2rem, (2rem + 2vw), 3.8rem) !important;
+    }
+
+}
+
+
+/* md */
+@media screen and (min-width:768px){
+    h2{
+        font-size: clamp(2rem, (2rem + 2vw), 3rem) !important;
+    }
+
+}
+
+/* lg */
+@media screen and (min-width:992px){
+
+    /* ==================== Nav */
+    nav .nav-tabs .nav-link:hover::before {
+        width: 100%;
+        height: 3px;
+        background: var(--light-purpule-600)
+    }
+    nav .nav-tabs .nav-link::before{
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 100%;
+        bottom: 0;;
+        width: 0;
+        transition: .3s all;
+    }
+    nav .nav-tabs .nav-link.active::before{
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: var(--light-purpule-600);
+        height: 3px;
+        width: 100%;
+    }
+    /* ==================== Nav end*/
+    .item{
+        height: 570px;
+    }
+
+    /* contact */
+    .d-grid {
+        grid-template-columns: 1fr 1fr 1fr; 
+        grid-template-areas: 
+            "info message message"
+            "info message message"
+            "con message message"
+            ". message message"; 
+    }
+    
+}
